@@ -7,16 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 01:10:57 +0000</lastBuildDate>
-    <item>
-      <title>Message from ESO RP Beacon #worldwide-beacon</title>
-      <link>https://discord.com/channels/1565322753467224097/1565322824502083756/1571398552884875347</link>
-      <description>*The would-be giantslayer appears to be pursuing his boast, after all, and has torn into the wilderness in pursuit of his quarry. Time will tell if his hunt proves succesful.*
-
-(Beacon moved, but scene still in play. En route to **Karthald Giant camp!** Whisper for invite/directions!)</description>
-      <guid isPermaLink="false">discord-msg-1571398552884875347</guid>
-      <pubDate>Sun, 15 Nov 2026 05:36:50 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 30 Nov 2026 01:15:59 +0000</lastBuildDate>
     <item>
       <title>Message from ESO RP Beacon #worldwide-beacon</title>
       <link>https://discord.com/channels/1565322753467224097/1565322824502083756/1571423296434610197</link>
@@ -280,6 +271,24 @@ Come to **The Lonely Troll Inn** in Solitude for some gossip and company!
 From the Solitude Docks Wayshrine, go uphill to the main city gates, enter, and turn left. The Lonely Troll is the first building on your left (look for the mug icon on the compass).</description>
       <guid isPermaLink="false">discord-msg-1576737212014395544</guid>
       <pubDate>Sun, 29 Nov 2026 23:10:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>Message from ESO RP Beacon #worldwide-beacon</title>
+      <link>https://discord.com/channels/1565322753467224097/1565322824502083756/1576768529510703226</link>
+      <description>Tavern night happening now!
+
+**Solitude Tavern Night** 🍻
+
+**Today • 6:00 PM CST – 10:00 PM CST**
+
+Come to **The Lonely Troll Inn** in Solitude for some gossip and company!
+
+📍 **Location:** The Lonely Troll Inn, Solitude, Western Skyrim (In-Game)
+
+**How to get there:**
+From the Solitude Docks Wayshrine, go uphill to the main city gates, enter, and turn left. The Lonely Troll is the first building on your left (look for the mug icon on the compass).</description>
+      <guid isPermaLink="false">discord-msg-1576768529510703226</guid>
+      <pubDate>Mon, 30 Nov 2026 01:15:12 +0000</pubDate>
     </item>
   </channel>
 </rss>
