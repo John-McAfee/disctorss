@@ -7,25 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 19:30:02 +0000</lastBuildDate>
-    <item>
-      <title>Message from ESO RP Beacon #worldwide-beacon</title>
-      <link>https://discord.com/channels/1565322753467224097/1565322824502083756/1574199617958977638</link>
-      <description>Happening in less than an hour, would love to see folks stop by!
-
-**Solitude Tavern Night** 🍻
-
-**Today • 6:00 PM – 10:00 PM**
-
-Come to **The Lonely Troll Inn** in Solitude for some gossip and company!
-
-📍 **Location:** The Lonely Troll Inn, Solitude, Western Skyrim (In-Game)
-
-**How to get there:**
-From the Solitude Docks Wayshrine, go uphill to the main city gates, enter, and turn left. The Lonely Troll is the first building on your left (look for the mug icon on the compass).</description>
-      <guid isPermaLink="false">discord-msg-1574199617958977638</guid>
-      <pubDate>Sun, 22 Nov 2026 23:07:16 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 12 Dec 2026 19:35:04 +0000</lastBuildDate>
     <item>
       <title>Message from ESO RP Beacon #worldwide-beacon</title>
       <link>https://discord.com/channels/1565322753467224097/1565322824502083756/1574199911983882350</link>
@@ -286,6 +268,15 @@ From the Solitude Docks Wayshrine, go uphill to the main city gates, enter, and 
 (( Anchor: `Gadrog gro-Urshgril` / `@wyrdflex`. Location: `Varied, actively wandering throughout Grahtwood! `Combat welcome, within reason - though please message prior to any overt hostility. Location will likely to change, so message ahead of time for grouping, instancing and transport. ))</description>
       <guid isPermaLink="false">discord-msg-1581370308881940612</guid>
       <pubDate>Sat, 12 Dec 2026 18:01:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>Message from ESO RP Beacon #worldwide-beacon</title>
+      <link>https://discord.com/channels/1565322753467224097/1565322824502083756/1581393177842294806</link>
+      <description>*Morning proceeds to mid-afternoon, and the sun soon finds it's way through the breakages of Grahtwood's copsing canopy. With a pair of fresh-felled bantams on his belt, the Wood Orc proceeds into the deeper jungle, following through to deeper, more trackless segments of brush...*
+
+(( Beacon departed. Thanks to all who came! Will be picking this back up in a few hours, so stay tuned! ))</description>
+      <guid isPermaLink="false">discord-msg-1581393177842294806</guid>
+      <pubDate>Sat, 12 Dec 2026 19:31:54 +0000</pubDate>
     </item>
   </channel>
 </rss>
