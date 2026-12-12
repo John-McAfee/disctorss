@@ -7,19 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 03:53:49 +0000</lastBuildDate>
-    <item>
-      <title>Message from ESO RP Beacon #worldwide-beacon</title>
-      <link>https://discord.com/channels/1565322753467224097/1565322824502083756/1572786789461266434</link>
-      <description>&gt;  *The Nightbox's sugar lounge, Tenurr Jana, is currently open in Rimmen. People in the know on Rimmen's nightlife might stop in for a drink, or to smoke some moonsugar, and chat.*
-
-[**Note: This is a mature setting. 18+ only, IC and OOC** Open RP in Rimmen, local characters suggested, but not required. Message
-`@rosehead` or use the script `/script JumpToSpecificHouse("@Rosehead",124)` to join]
-
-@Elsweyr Ping</description>
-      <guid isPermaLink="false">discord-msg-1572786789461266434</guid>
-      <pubDate>Thu, 19 Nov 2026 01:33:11 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 12 Dec 2026 03:58:51 +0000</lastBuildDate>
     <item>
       <title>Message from ESO RP Beacon #worldwide-beacon</title>
       <link>https://discord.com/channels/1565322753467224097/1565322824502083756/1573143072555143201</link>
@@ -291,6 +279,17 @@ From the Solitude Docks Wayshrine, go uphill to the main city gates, enter, and 
 &gt; **Contact:** ``@Nitewalker314`` (← will be available for ports until &lt;t:1797042600:t&gt;)</description>
       <guid isPermaLink="false">discord-msg-1581120993361920000</guid>
       <pubDate>Sat, 12 Dec 2026 01:30:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Message from ESO RP Beacon #worldwide-beacon</title>
+      <link>https://discord.com/channels/1565322753467224097/1565322824502083756/1581157399732031599</link>
+      <description>*At Reman's Bluff, a solitary hunter takes his post. His duties are split even, caught between inventory of goods and mindful watching of the stronghold gate.*
+
+*This is a rare opportunity, to be sure, for the Barkbite seldom crack their gates for long. To passerby, this represents a rare - if somewhat charged - opportunity to meet with the one, friendly tribe of Valenwood Orsimer.*
+
+(( Anchor: Gadrog gro-Urshgril / wyrdflex. Location: Reman's Bluff, Grahtwood. Conflict ill-advised due to location. Message for an invite and speedy transport! ))</description>
+      <guid isPermaLink="false">discord-msg-1581157399732031599</guid>
+      <pubDate>Sat, 12 Dec 2026 03:55:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
