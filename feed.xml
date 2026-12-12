@@ -7,18 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 05:49:35 +0000</lastBuildDate>
-    <item>
-      <title>Message from ESO RP Beacon #worldwide-beacon</title>
-      <link>https://discord.com/channels/1565322753467224097/1565322824502083756/1573143072555143201</link>
-      <description>@Valenwood Ping 
-
-*A gathering at Tree-Ring Trading Circle **in Woodhearth** has begun for a public ritual called The Rites of Windfall. All are welcome to join, bosmer and traveler alike.*
-
-(contact `@rosehead` for phasing or questions)</description>
-      <guid isPermaLink="false">discord-msg-1573143072555143201</guid>
-      <pubDate>Fri, 20 Nov 2026 01:08:56 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 12 Dec 2026 05:54:37 +0000</lastBuildDate>
     <item>
       <title>Message from ESO RP Beacon #worldwide-beacon</title>
       <link>https://discord.com/channels/1565322753467224097/1565322824502083756/1573510850013298743</link>
@@ -290,6 +279,17 @@ From the Solitude Docks Wayshrine, go uphill to the main city gates, enter, and 
 (( Anchor: Gadrog gro-Urshgril / wyrdflex. Location: Reman's Bluff, Grahtwood. Conflict ill-advised due to location. Message for an invite and speedy transport! ))</description>
       <guid isPermaLink="false">discord-msg-1581157399732031599</guid>
       <pubDate>Sat, 12 Dec 2026 03:55:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Message from ESO RP Beacon #worldwide-beacon</title>
+      <link>https://discord.com/channels/1565322753467224097/1565322824502083756/1581186443760640063</link>
+      <description>*It is ever a cautious thing, when an orcish stronghold bares it's gates. The chance allowance proved fruitful for one, tonight. Goods were exchanged, their trades sealed by way of brawling. News from far quarters was brought in. Agreements were struck with outlander tribes.*
+
+*The evening wheedles on. Soon, the gates draw back to shutter, and the varied families of the Barkbite arrange themselves to slumber.*
+
+(Beacon departed. Thank you all who came out!)</description>
+      <guid isPermaLink="false">discord-msg-1581186443760640063</guid>
+      <pubDate>Sat, 12 Dec 2026 05:50:25 +0000</pubDate>
     </item>
   </channel>
 </rss>
