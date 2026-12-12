@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 22:26:15 +0000</lastBuildDate>
-    <item>
-      <title>Message from ESO RP Beacon #worldwide-beacon</title>
-      <link>https://discord.com/channels/1565322753467224097/1565322824502083756/1574199911983882350</link>
-      <description>(edit, CST)</description>
-      <guid isPermaLink="false">discord-msg-1574199911983882350</guid>
-      <pubDate>Sun, 22 Nov 2026 23:08:26 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 12 Dec 2026 22:31:17 +0000</lastBuildDate>
     <item>
       <title>Message from ESO RP Beacon #worldwide-beacon</title>
       <link>https://discord.com/channels/1565322753467224097/1565322824502083756/1574212935075766365</link>
@@ -277,6 +270,19 @@ From the Solitude Docks Wayshrine, go uphill to the main city gates, enter, and 
 (( Beacon departed. Thanks to all who came! Will be picking this back up in a few hours, so stay tuned! ))</description>
       <guid isPermaLink="false">discord-msg-1581393177842294806</guid>
       <pubDate>Sat, 12 Dec 2026 19:31:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Message from ESO RP Beacon #worldwide-beacon</title>
+      <link>https://discord.com/channels/1565322753467224097/1565322824502083756/1581437477015523503</link>
+      <description>*The Redfur Trading Post is a constant swarm of activity, being host to all manner of far-ranging trades-mer, Baandari and others. It's busied intersection, where the glint and glamour of mercantilism competes with the crumbling infrastructure of it's old walls - and the constant, twining tries of the living forest below.*
+
+*Caught by so much hurry, the residents pay little heed to the furtive figure perched outside it's bounds. The twining branches afford an easy, shadowing draw about, further obscuring the painted camouflage of it's hide. A wood orc on the hunt, he'd make for an easy missed thing - and nevermind how still and attentive he holds himself, at ready.*
+
+*It's a wonder to see one of the Valenwood orcs this close to a trade post. Is he pursuing game, as it happens near the water? Or could the local tribes be scouting the Dominion's borders, in ready for another march?*
+
+(( Anchor: Gadrog gro-Urshgril / wyrdflex. Location: Redfur Trading Post, Grahtwood. Conflict welcome within reason. Message ahead for instancing and transport. ))</description>
+      <guid isPermaLink="false">discord-msg-1581437477015523503</guid>
+      <pubDate>Sat, 12 Dec 2026 22:27:56 +0000</pubDate>
     </item>
   </channel>
 </rss>
