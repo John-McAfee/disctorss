@@ -7,28 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 23:31:21 +0000</lastBuildDate>
-    <item>
-      <title>Message from ESO RP Beacon #worldwide-beacon</title>
-      <link>https://discord.com/channels/1565322753467224097/1565322824502083756/1574565699639058432</link>
-      <description>📍 **Karth River - Western Skyrim**
-
-*A warhorn sounds, joined by an echoing rattle of spears. The sound reaches through the breadth of the Karth river valley, met with response by a hundred or more war-cries and witch-chants.*
-
-*A dozen armed hands - farmers, porters, even simple drunks - marches out from the **Eversnow Inn,** beating a steady trek to the border of **The Reach,** every trackless mile preceded by a unified, blustering chant:*
-
-**"RAIDING! REAVING! REVENGE!"**
-
-*It's a rabble, to be sure, but one whose aim is steady and determined. They take pause at the bridge into Karthside proper, preparing to meet a line of arranged Reachfolk defenders.*
-
-*Alas! War is returned to Skyrim!*
-
-(( The first event in the **Bedlam at the Border** series -- taking players for both sides of a protracted engagement! Want to defend the Reach, or seize it's easy plunder? Jump in, and duke it out! **NO PERMANENT INJURY OR CHARACTER DEATH WILL BE ENFORCED,** this is simply for fun! ))
-
-(( Anchor: `@wyrdflex` / `Bralgi Floe-Foot`. This event is set to last a minute, and the outcome will ultimately be shaped by your efforts - so no worries for latecomers! ))</description>
-      <guid isPermaLink="false">discord-msg-1574565699639058432</guid>
-      <pubDate>Mon, 23 Nov 2026 23:21:56 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sun, 13 Dec 2026 23:36:23 +0000</lastBuildDate>
     <item>
       <title>Message from ESO RP Beacon #worldwide-beacon</title>
       <link>https://discord.com/channels/1565322753467224097/1565322824502083756/1574625716190978110</link>
@@ -280,6 +259,24 @@ From the Solitude Docks Wayshrine, go uphill to the main city gates, enter, and 
 (( Beacon departed! Thanks to all who came! ))</description>
       <guid isPermaLink="false">discord-msg-1581515085669736449</guid>
       <pubDate>Sun, 13 Dec 2026 03:36:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>Message from ESO RP Beacon #worldwide-beacon</title>
+      <link>https://discord.com/channels/1565322753467224097/1565322824502083756/1581816283589246987</link>
+      <description>30 minutes!
+
+**Solitude Tavern Night** 🍻
+
+**Today • 6:00 PM CST – 10:00 PM CST**
+
+Come to **The Lonely Troll Inn** in Solitude for some gossip and company!
+
+📍 **Location:** The Lonely Troll Inn, Solitude, Western Skyrim (In-Game)
+
+**How to get there:**
+From the Solitude Docks Wayshrine, go uphill to the main city gates, enter, and turn left. The Lonely Troll is the first building on your left (look for the mug icon on the compass).</description>
+      <guid isPermaLink="false">discord-msg-1581816283589246987</guid>
+      <pubDate>Sun, 13 Dec 2026 23:33:10 +0000</pubDate>
     </item>
   </channel>
 </rss>
