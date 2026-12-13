@@ -7,25 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 23:56:52 +0000</lastBuildDate>
-    <item>
-      <title>Message from ESO RP Beacon #worldwide-beacon</title>
-      <link>https://discord.com/channels/1565322753467224097/1565322824502083756/1574212935075766365</link>
-      <description>Tavern night happening now!
-
-**Solitude Tavern Night** 🍻
-
-**Today • 6:00 PM CST – 10:00 PM CST**
-
-Come to **The Lonely Troll Inn** in Solitude for some gossip and company!
-
-📍 **Location:** The Lonely Troll Inn, Solitude, Western Skyrim (In-Game)
-
-**How to get there:**
-From the Solitude Docks Wayshrine, go uphill to the main city gates, enter, and turn left. The Lonely Troll is the first building on your left (look for the mug icon on the compass).</description>
-      <guid isPermaLink="false">discord-msg-1574212935075766365</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:11 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sun, 13 Dec 2026 00:01:54 +0000</lastBuildDate>
     <item>
       <title>Message from ESO RP Beacon #worldwide-beacon</title>
       <link>https://discord.com/channels/1565322753467224097/1565322824502083756/1574265839123832966</link>
@@ -283,6 +265,17 @@ From the Solitude Docks Wayshrine, go uphill to the main city gates, enter, and 
 (( Anchor: Gadrog gro-Urshgril / wyrdflex. Location: Redfur Trading Post, Grahtwood. Conflict welcome within reason. Message ahead for instancing and transport. ))</description>
       <guid isPermaLink="false">discord-msg-1581437477015523503</guid>
       <pubDate>Sat, 12 Dec 2026 22:27:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Message from ESO RP Beacon #worldwide-beacon</title>
+      <link>https://discord.com/channels/1565322753467224097/1565322824502083756/1581460456978129007</link>
+      <description>*An hour past, and the orc sights his prey. A loosed arrow pierces the dark, and the bursting trade of the Redfur Post is halted, for a moment, but the clamor of a wounded beast in flight.*
+
+*The hunter takes to his prize, then, dressing his game direct on the outpost's periphery. Quartered pieces in tow, the orc soon departs, returned to the winding Grahtwood trails.*
+
+(( Valenwood departed. Back in a bit! ))</description>
+      <guid isPermaLink="false">discord-msg-1581460456978129007</guid>
+      <pubDate>Sat, 12 Dec 2026 23:59:15 +0000</pubDate>
     </item>
   </channel>
 </rss>
