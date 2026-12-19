@@ -7,22 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 01:29:53 +0000</lastBuildDate>
-    <item>
-      <title>Message from ESO RP Beacon #worldwide-beacon</title>
-      <link>https://discord.com/channels/1565322753467224097/1565322824502083756/1575003235025027123</link>
-      <description>*A murder of ravens crests over the Retreat. Greedy for carrion, they circle long over the wounded.*
-
-*The Reach has it's own means and ways, and the flight of birds is but one tongue the spirits have. It would be a mistake to think the circling ravens for mere scavengers. Their course is more deliberate; their cawing song unmistaking, for those with ear to listen.*
-
-*Gradually, one at a time, the wounded begin to hear that song. They take leave from their tents, working past injury to follow the night, venturing out into the trackless dark. A raven follows each, the song pursuant.*
-
-*It would be easy to second-guess that sound, and ignore the almost-human talk beneath. When it quit, the dark was all that was left there, with not a sound to follow through the night.*
-
-(( Beacon departed. Thanks to all who came. Follow-up coming soon! ))</description>
-      <guid isPermaLink="false">discord-msg-1575003235025027123</guid>
-      <pubDate>Wed, 25 Nov 2026 04:20:33 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 19 Dec 2026 01:34:54 +0000</lastBuildDate>
     <item>
       <title>Message from ESO RP Beacon #worldwide-beacon</title>
       <link>https://discord.com/channels/1565322753467224097/1565322824502083756/1575303724228812892</link>
@@ -271,6 +256,21 @@ From the Solitude Docks Wayshrine, go uphill to the main city gates, enter, and 
 (( Beacon departed! ))</description>
       <guid isPermaLink="false">discord-msg-1581905102338261084</guid>
       <pubDate>Mon, 14 Dec 2026 05:26:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>Message from ESO RP Beacon #worldwide-beacon</title>
+      <link>https://discord.com/channels/1565322753467224097/1565322824502083756/1583657710644367541</link>
+      <description>@Hammerfell Ping  
+
+*The warmth of Abah's Landing harkens! What tales will you tell? What rumors will you hear? What connections and friendships might you make? Find out as the city comes alive!*
+
+&gt; **Roleplayers Unlimited's** weekly Abah's Landing RP is starting in the courtyard of the **Hew's Mane tavern**! Feel free to stop by!
+&gt; -# Open vampires, werewolves, daedra, etc. should expect potentially hostile encounters in Abah's Landing.
+&gt; 
+&gt; **When:** &lt;t:1797643800:t&gt; – &lt;t:1797651000:t&gt; **(localized)**
+&gt; **Contact:** No specific point of contact this week</description>
+      <guid isPermaLink="false">discord-msg-1583657710644367541</guid>
+      <pubDate>Sat, 19 Dec 2026 01:30:21 +0000</pubDate>
     </item>
   </channel>
 </rss>
