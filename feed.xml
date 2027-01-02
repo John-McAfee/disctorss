@@ -7,25 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 00:57:08 +0000</lastBuildDate>
-    <item>
-      <title>Message from ESO RP Beacon #worldwide-beacon</title>
-      <link>https://discord.com/channels/1565322753467224097/1565322824502083756/1576768529510703226</link>
-      <description>Tavern night happening now!
-
-**Solitude Tavern Night** 🍻
-
-**Today • 6:00 PM CST – 10:00 PM CST**
-
-Come to **The Lonely Troll Inn** in Solitude for some gossip and company!
-
-📍 **Location:** The Lonely Troll Inn, Solitude, Western Skyrim (In-Game)
-
-**How to get there:**
-From the Solitude Docks Wayshrine, go uphill to the main city gates, enter, and turn left. The Lonely Troll is the first building on your left (look for the mug icon on the compass).</description>
-      <guid isPermaLink="false">discord-msg-1576768529510703226</guid>
-      <pubDate>Mon, 30 Nov 2026 01:15:12 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 02 Jan 2027 01:02:10 +0000</lastBuildDate>
     <item>
       <title>Message from ESO RP Beacon #worldwide-beacon</title>
       <link>https://discord.com/channels/1565322753467224097/1565322824502083756/1578584273340858376</link>
@@ -274,6 +256,21 @@ Come to **The Lonely Troll Inn** in Solitude for some gossip and company!
 From the Solitude Docks Wayshrine, go uphill to the main city gates, enter, and turn left. The Lonely Troll is the first building on your left (look for the mug icon on the compass).</description>
       <guid isPermaLink="false">discord-msg-1584358979071512730</guid>
       <pubDate>Sun, 20 Dec 2026 23:56:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Message from ESO RP Beacon #worldwide-beacon</title>
+      <link>https://discord.com/channels/1565322753467224097/1565322824502083756/1588724027457937612</link>
+      <description>@Hammerfell Ping
+
+*The warmth of Abah's Landing harkens! What tales will you tell? What rumors will you hear? What connections and friendships might you make? Find out as the city comes alive!*
+
+&gt; **Roleplayers Unlimited's** weekly Abah's Landing RP is starting soon in the courtyard of the **Hew's Mane tavern**! Feel free to stop by!
+&gt; -# Open vampires, werewolves, daedra, etc. should expect potentially hostile encounters in Abah's Landing.
+&gt; 
+&gt; **When:** &lt;t:1798853400:t&gt; - &lt;t:1798860600:t&gt;  **(localized)**
+&gt; **Contact:** No specific point of contact this week</description>
+      <guid isPermaLink="false">discord-msg-1588724027457937612</guid>
+      <pubDate>Sat, 02 Jan 2027 01:02:05 +0000</pubDate>
     </item>
   </channel>
 </rss>
